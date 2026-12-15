@@ -932,7 +932,7 @@ main { position: relative; z-index: 1; }
   border: 1px solid var(--glass-border-dim);
 }
 
-#projects { scroll-margin-top: calc(var(--nav-h) + 24px); }
+main .section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 .project-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));

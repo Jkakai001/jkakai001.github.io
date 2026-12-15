@@ -1,11 +1,11 @@
 {
   "seo": {
-    "title": "John Kakai",
+    "title": "John Misiko Kakai",
     "description": "Data Scientist & Machine Learning Engineer."
   },
   "nav": {
     "logoInitials": "JK",
-    "name": "John Kakai"
+    "name": "John Misiko Kakai"
   },
   "hero": {
     "eyebrow": "Nairobi, Kenya",
@@ -34,10 +34,12 @@
       "title": "Data Analyst Specialist",
       "org": "United Nations Population Fund (UNFPA) · Nairobi, Kenya",
       "dates": "Sep 2026 — Present",
-      "description": "Conduct multi-country statistical analysis generating FGM risk and prevalence estimates from DHIS2 and MICS survey data, and build data pipelines integrating programmatic, geospatial, and health information data for the Joint Programme on the Elimination of Female Genital Mutilation.",
+      "description": "Conduct multi-country statistical analysis generating FGM risk and prevalence estimates from DHS, MICS and DHIS2 data, and build data pipelines integrating programmatic, geospatial, and health information data for the Joint Programme on the Elimination of Female Genital Mutilation.",
       "tags": [
         "Data Science",
-        "Public Health Analytics"
+        "Public Health Analytics",
+        "DHS & MICS",
+        "R"
       ]
     },
     {
@@ -123,7 +125,12 @@
       "title": "FGM Data Explorer",
       "affiliation": "UNFPA",
       "description": "Interactive maps and charts of female genital mutilation (FGM) prevalence, risk and attitudes, covering 15 countries with data from DHS, MICS and other national surveys. Compares direct survey estimates with small-area estimates, down to district level where available, and flags uncertain results.",
-      "tags": ["Small-area estimation", "Survey data", "MapLibre", "JavaScript"],
+      "tags": [
+        "Small-area estimation",
+        "Survey data",
+        "MapLibre",
+        "JavaScript"
+      ],
       "liveUrl": "https://jkakai001.github.io/FGM_dashboard/",
       "codeUrl": "https://github.com/Jkakai001/FGM_dashboard"
     },
@@ -132,9 +139,28 @@
       "title": "CPD Intelligence",
       "affiliation": "UNFPA",
       "description": "Maps how strongly UNFPA country programmes commit to civil registration and vital statistics across 154 countries and territories. A pipeline extracts each programme document, finds and grades the relevant passages with keyword rules and an LLM, and links every score to its evidence.",
-      "tags": ["LLM classification", "Document extraction", "Python", "Plotly"],
+      "tags": [
+        "LLM classification",
+        "Document extraction",
+        "Python",
+        "Plotly"
+      ],
       "liveUrl": "https://jkakai001.github.io/cpd-intelligence/",
       "codeUrl": "https://github.com/Jkakai001/cpd-intelligence"
+    },
+    {
+      "image": "",
+      "title": "Leave No One Behind (LNOB) Assessment: Pakistan",
+      "affiliation": "Using the UN ESCAP LNOB method",
+      "description": "Identifies which groups are furthest behind in financial account ownership (SDG 8.10.2) in Pakistan. Applies ESCAP's classification tree algorithm and dissimilarity index in R to World Bank Global Findex 2025 survey data, comparing people by sex, age, education, income and residence.",
+      "tags": [
+        "R",
+        "LNOB",
+        "Classification trees",
+        "SDG indicators"
+      ],
+      "liveUrl": "",
+      "codeUrl": ""
     }
   ],
   "education": [
@@ -155,6 +181,7 @@
   ],
   "skills": [
     "Python",
+    "R",
     "Deep Learning",
     "PyTorch",
     "TensorFlow / Keras",
@@ -165,7 +192,13 @@
     "Google Earth Engine",
     "Geographic Information Systems (GIS)",
     "ArcGIS Pro",
-    "Remote Sensing"
+    "Remote Sensing",
+    "DHS & MICS Survey Analysis",
+    "Small-Area Estimation",
+    "LNOB Analysis (ESCAP method)",
+    "DHIS2",
+    "ODK / KoboToolbox",
+    "ActivityInfo"
   ],
   "certifications": [
     {
