@@ -47,10 +47,11 @@
       "title": "Humanitarian Data Science Intern",
       "org": "UN Office for the Coordination of Humanitarian Affairs (OCHA) · Remote | Geneva, Switzerland",
       "dates": "Jun 2026 — Aug 2026",
-      "description": "Supported the HPC Country Module for partner reporting and humanitarian planning, and applied data analytics and visualization to humanitarian needs assessments, response planning, and coordination dashboards.",
+      "description": "Supported the HPC Country Module for partner reporting and humanitarian planning, and applied data analytics and visualization to humanitarian needs assessments, response planning, and coordination dashboards. Led the preparation of ActivityInfo training videos for partner onboarding.",
       "tags": [
         "Data Science",
-        "Humanitarian Analytics"
+        "Humanitarian Analytics",
+        "ActivityInfo"
       ]
     },
     {
@@ -147,6 +148,21 @@
       ],
       "liveUrl": "https://jkakai001.github.io/cpd-intelligence/",
       "codeUrl": "https://github.com/Jkakai001/cpd-intelligence"
+    },
+    {
+      "image": "",
+      "title": "HPC Logframes Studio",
+      "affiliation": "UN OCHA",
+      "description": "A web app for working with country logframes, the results plans behind the Humanitarian Programme Cycle (HPC). Pulls live ActivityInfo data for a country, answers questions about it using Claude, and generates Excel templates with country-specific indicators.",
+      "tags": [
+        "ActivityInfo",
+        "React",
+        "FastAPI",
+        "LLMs",
+        "Docker"
+      ],
+      "liveUrl": "",
+      "codeUrl": ""
     },
     {
       "image": "",
