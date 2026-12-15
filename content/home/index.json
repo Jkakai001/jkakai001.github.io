@@ -161,6 +161,49 @@
       ],
       "liveUrl": "",
       "codeUrl": ""
+    },
+    {
+      "image": "",
+      "title": "AI Risk Screening for Trade Compliance",
+      "affiliation": "Bite Data",
+      "description": "AI agents that screen companies for trade and ownership risk. Reviews run in the background, show live progress, and are saved and emailed when finished. Includes the risk-screening API and its automated tests.",
+      "tags": [
+        "AI agents",
+        "API design",
+        "Risk screening",
+        "Trade compliance"
+      ],
+      "liveUrl": "",
+      "codeUrl": ""
+    },
+    {
+      "image": "",
+      "title": "Customs Entry Review Agent",
+      "affiliation": "Bite Data",
+      "description": "An AI agent that reviews US customs entry packages. It extracts data from digital and scanned documents, checks that required forms are present, and compares key fields across documents to flag mismatches.",
+      "tags": [
+        "AI agents",
+        "OCR",
+        "Python",
+        "AWS"
+      ],
+      "liveUrl": "",
+      "codeUrl": ""
+    },
+    {
+      "image": "",
+      "title": "RAG Document Analysis Agent",
+      "affiliation": "Independent project",
+      "description": "Answers questions about PDF documents and cites its sources. Handles scanned files, remembers the conversation, and works with OpenAI, Anthropic and Gemini models through a web app, command line or API.",
+      "tags": [
+        "RAG",
+        "LangChain",
+        "ChromaDB",
+        "FastAPI",
+        "Streamlit"
+      ],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/Jkakai001/rag_document_processing_agent"
     }
   ],
   "education": [
