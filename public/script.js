@@ -176,6 +176,19 @@ if (previewConfirmBtn) {
   });
 }
 
+// Project filter buttons: show only the cards in the chosen category
+var filterButtons = document.querySelectorAll('.project-filter');
+filterButtons.forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var cat = btn.getAttribute('data-filter');
+    filterButtons.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+    document.querySelectorAll('.project-card').forEach(function (card) {
+      var cats = (card.getAttribute('data-categories') || '').split('|');
+      card.hidden = cat !== 'all' && cats.indexOf(cat) === -1;
+    });
+  });
+});
+
 // Scroll-reveal for .reveal elements
 var revealEls = document.querySelectorAll('.reveal');
 if ('IntersectionObserver' in window && revealEls.length) {

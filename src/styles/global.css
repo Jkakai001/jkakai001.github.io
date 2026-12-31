@@ -981,6 +981,23 @@ main .section { scroll-margin-top: calc(var(--nav-h) + 24px); }
 }
 .project-shot img { display: block; width: 100%; height: auto; }
 .project-more { margin-top: 28px; }
+.project-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+.project-filter {
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  color: var(--ink-soft);
+  background: var(--glass-fill-soft);
+  border: 1px solid var(--glass-border-dim);
+  transition: background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease);
+}
+.project-filter:hover { border-color: var(--azure); color: var(--ink); }
+.project-filter[aria-pressed="true"] { background: var(--azure); border-color: var(--azure); color: #14120f; }
+.project-filter:focus-visible { outline: 2px solid var(--azure); outline-offset: 2px; }
+.project-card[hidden] { display: none; }
 .project-affil img {
   width: 22px;
   height: 22px;

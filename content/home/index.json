@@ -133,7 +133,11 @@
         "JavaScript"
       ],
       "liveUrl": "https://jkakai001.github.io/FGM_dashboard/",
-      "codeUrl": "https://github.com/Jkakai001/FGM_dashboard"
+      "codeUrl": "https://github.com/Jkakai001/FGM_dashboard",
+      "categories": [
+        "Data & surveys",
+        "GIS & earth observation"
+      ]
     },
     {
       "image": "/assets/project-cpd.jpg",
@@ -147,7 +151,10 @@
         "Plotly"
       ],
       "liveUrl": "https://jkakai001.github.io/cpd-intelligence/",
-      "codeUrl": "https://github.com/Jkakai001/cpd-intelligence"
+      "codeUrl": "https://github.com/Jkakai001/cpd-intelligence",
+      "categories": [
+        "AI & LLMs"
+      ]
     },
     {
       "image": "",
@@ -162,7 +169,11 @@
         "Docker"
       ],
       "liveUrl": "",
-      "codeUrl": ""
+      "codeUrl": "",
+      "categories": [
+        "AI & LLMs",
+        "Data & surveys"
+      ]
     },
     {
       "image": "",
@@ -176,7 +187,10 @@
         "SDG indicators"
       ],
       "liveUrl": "",
-      "codeUrl": "https://github.com/Jkakai001/escap-lnob-findex-pakistan"
+      "codeUrl": "https://github.com/Jkakai001/escap-lnob-findex-pakistan",
+      "categories": [
+        "Data & surveys"
+      ]
     },
     {
       "image": "",
@@ -190,7 +204,10 @@
         "Trade compliance"
       ],
       "liveUrl": "",
-      "codeUrl": ""
+      "codeUrl": "",
+      "categories": [
+        "AI & LLMs"
+      ]
     },
     {
       "image": "",
@@ -204,7 +221,11 @@
         "AWS"
       ],
       "liveUrl": "",
-      "codeUrl": ""
+      "codeUrl": "",
+      "categories": [
+        "AI & LLMs",
+        "Cloud & MLOps"
+      ]
     },
     {
       "image": "",
@@ -219,7 +240,133 @@
         "Streamlit"
       ],
       "liveUrl": "",
-      "codeUrl": "https://github.com/Jkakai001/rag_document_processing_agent"
+      "codeUrl": "https://github.com/Jkakai001/rag_document_processing_agent",
+      "categories": [
+        "AI & LLMs"
+      ]
+    },
+    {
+      "image": "",
+      "title": "Land Suitability Analysis Platform",
+      "affiliation": "",
+      "description": "Scores land for 19 uses, from solar farms and crops to landfill sites and flood risk. Pulls satellite, terrain and climate data from Google Earth Engine, scores it with multi-criteria decision analysis, and uses an LLM grounded in the literature to explain results on an interactive map.",
+      "tags": [
+        "Google Earth Engine",
+        "MCDA",
+        "LLMs",
+        "Flask",
+        "Leaflet"
+      ],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/Jkakai001/Landos_GIS_based_suitability_analysis",
+      "categories": [
+        "GIS & earth observation",
+        "AI & LLMs"
+      ]
+    },
+    {
+      "image": "/assets/project-segmentation.jpg",
+      "title": "Land Cover Segmentation from Satellite Images",
+      "affiliation": "Carnegie Mellon University",
+      "description": "Labels every pixel of a satellite image by land cover, such as buildings, farmland, water and roads. Builds U-Net models with MobileNetV2 and ResNet-50 encoders, and a custom network, in PyTorch on Gaofen satellite images and the LandCover.ai dataset.",
+      "tags": [
+        "Semantic segmentation",
+        "U-Net",
+        "PyTorch",
+        "Rasterio"
+      ],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/Jkakai001/Architectures-for-Semantic-Segmentation",
+      "categories": [
+        "GIS & earth observation"
+      ]
+    },
+    {
+      "image": "/assets/project-poverty.jpg",
+      "title": "Poverty Mapping from Satellite Imagery",
+      "affiliation": "Carnegie Mellon University",
+      "description": "Predicts village-level poverty in Kenya and Nigeria by linking household survey data with features extracted from satellite images (MOSAIKS), and maps the surveyed communities.",
+      "tags": [
+        "Remote sensing",
+        "GeoPandas",
+        "scikit-learn",
+        "Survey data"
+      ],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/Jkakai001/Poverty-prediction-from-satellite-imagery",
+      "categories": [
+        "GIS & earth observation",
+        "Data & surveys"
+      ]
+    },
+    {
+      "image": "",
+      "title": "Crop Type Classification",
+      "affiliation": "Carnegie Mellon University",
+      "description": "Classifies crops from Sentinel-2 and PlanetScope satellite data using vegetation indices such as NDVI, EVI and SAVI, comparing random forest, XGBoost, LightGBM, SVM and k-nearest-neighbour models.",
+      "tags": [
+        "Sentinel-2",
+        "Vegetation indices",
+        "XGBoost",
+        "LightGBM"
+      ],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/Jkakai001/Image-Filtering-and-Crop-Classification-using-ML-models",
+      "categories": [
+        "GIS & earth observation"
+      ]
+    },
+    {
+      "image": "",
+      "title": "Kigali Bus Network Optimization",
+      "affiliation": "",
+      "description": "Analyses Kigali's bus network against motorcycle and car taxi trips. Builds a demand-weighted network from bus stops and roads, ranks stop performance, finds where other modes compete, and recommends improvements.",
+      "tags": [
+        "Network analysis",
+        "GeoPandas",
+        "Urban mobility",
+        "Python"
+      ],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/Jkakai001/Bus-Route-Optimization",
+      "categories": [
+        "GIS & earth observation",
+        "Data & surveys"
+      ]
+    },
+    {
+      "image": "",
+      "title": "Model Training and Deployment on Azure ML",
+      "affiliation": "Carnegie Mellon University",
+      "description": "Trained LeNet, AlexNet and logistic regression image models in PyTorch on CPU and GPU in Azure Machine Learning, then deployed them as prediction APIs, locally and on Azure Container Instances. A follow-up project deployed a transformer question-answering model the same way.",
+      "tags": [
+        "Azure ML",
+        "PyTorch",
+        "Model deployment",
+        "Docker"
+      ],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/Jkakai001/Model-development-and-Deployment-Using-Azure",
+      "categories": [
+        "Cloud & MLOps"
+      ]
+    },
+    {
+      "image": "",
+      "title": "Movie Recommender in Production",
+      "affiliation": "Carnegie Mellon University · Team project",
+      "description": "A recommender trained on a live Kafka event stream and served from containers behind a load balancer, with Prometheus and Grafana monitoring and retraining. My part: data validation, drift detection, offline evaluation and a suite of over 90 tests.",
+      "tags": [
+        "Kafka",
+        "Docker",
+        "Monitoring",
+        "Drift detection"
+      ],
+      "liveUrl": "",
+      "codeUrl": "",
+      "categories": [
+        "Cloud & MLOps"
+      ]
     }
   ],
   "education": [

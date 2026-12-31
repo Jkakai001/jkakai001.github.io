@@ -7,6 +7,12 @@ interface Props {
 }
 
 const { data } = Astro.props;
+// Filter buttons appear in this order; any other category goes at the end.
+const categoryOrder = ["AI & LLMs", "GIS & earth observation", "Data & surveys", "Cloud & MLOps"];
+const rank = (c: string) => (categoryOrder.indexOf(c) + 1 || 99);
+const projectCategories = [...new Set((data?.projects ?? []).flatMap((p) => p?.categories ?? []))]
+  .filter((c): c is string => Boolean(c))
+  .sort((a, b) => rank(a) - rank(b));
 ---
 
 {data && (
@@ -145,9 +151,17 @@ const { data } = Astro.props;
           <span class="section-index mono">Projects</span>
           <h2>Selected projects</h2>
         </div>
+        {projectCategories.length > 1 && (
+          <div class="project-filters" role="group" aria-label="Filter projects">
+            <button type="button" class="project-filter" data-filter="all" aria-pressed="true">All</button>
+            {projectCategories.map((cat) => (
+              <button type="button" class="project-filter" data-filter={cat} aria-pressed="false">{cat}</button>
+            ))}
+          </div>
+        )}
         <div class="project-grid">
           {data.projects?.map((item) => item && (
-            <article class="project-card glass">
+            <article class="project-card glass" data-categories={(item.categories ?? []).join("|")}>
               {item.image && (
                 <a class="project-shot" href={item.liveUrl} target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
                   <img src={item.image} alt="" loading="lazy" width="1200" height="750" data-tina-field={tinaField(item, "image")} />
@@ -160,7 +174,7 @@ const { data } = Astro.props;
                 {item.tags?.map((tag) => <span class="tag">{tag}</span>)}
               </div>
               <div class="project-links">
-                {item.liveUrl && <a class="project-link" href={item.liveUrl} target="_blank" rel="noopener" aria-label={`Open ${item.title}`}>Open dashboard</a>}
+                {item.liveUrl && <a class="project-link" href={item.liveUrl} target="_blank" rel="noopener" aria-label={`Open ${item.title}`}>Open project</a>}
                 {item.codeUrl && <a class="project-link" href={item.codeUrl} target="_blank" rel="noopener" aria-label={`Source code for ${item.title}`}>Source code</a>}
               </div>
             </article>

@@ -136,6 +136,13 @@ export default defineConfig({
               { type: "string", name: "tags", label: "Tags", list: true },
               { type: "string", name: "liveUrl", label: "Live site URL" },
               { type: "string", name: "codeUrl", label: "Source code URL (optional)" },
+              {
+                type: "string",
+                name: "categories",
+                label: "Categories (used by the filter buttons)",
+                list: true,
+                options: ["GIS & earth observation", "AI & LLMs", "Data & surveys", "Cloud & MLOps"],
+              },
             ],
           },
           {
