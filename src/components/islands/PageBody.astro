@@ -68,6 +68,7 @@ const projectCategories = [...new Set((data?.projects ?? []).flatMap((p) => p?.c
           <h1 class="hero-headline">
             <span class="line" data-tina-field={tinaField(data.hero, "headlineLine1")}>{data.hero?.headlineLine1}</span>
             <span class="line" data-tina-field={tinaField(data.hero, "headlineLine2")}>{data.hero?.headlineLine2}</span>
+            {data.hero?.headlineSpecialty && <span class="line hero-specialty" data-tina-field={tinaField(data.hero, "headlineSpecialty")}>{data.hero.headlineSpecialty}</span>}
             <span class="line accent-script" data-tina-field={tinaField(data.hero, "headlineLine3")}>{data.hero?.headlineLine3}</span>
           </h1>
           <p class="hero-lede hero-lede-dark" data-tina-field={tinaField(data.hero, "lede")}>{data.hero?.lede}</p>

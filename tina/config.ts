@@ -80,6 +80,7 @@ export default defineConfig({
               { type: "string", name: "eyebrow", label: "Eyebrow (location)" },
               { type: "string", name: "headlineLine1", label: "Headline — line 1" },
               { type: "string", name: "headlineLine2", label: "Headline — line 2" },
+              { type: "string", name: "headlineSpecialty", label: "Headline — specialty line (optional)" },
               { type: "string", name: "headlineLine3", label: "Headline — accent line" },
               { type: "string", name: "lede", label: "Lede paragraph", ui: { component: "textarea" } },
               { type: "string", name: "openNote", label: "Availability note" },
